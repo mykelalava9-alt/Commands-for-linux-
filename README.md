@@ -1,11 +1,7 @@
 # Commands-for-linux-
 Commands for linux like a guide
 # 🐧 Linux Command Portfolio
-
-Mi biblioteca personal de comandos Linux para aprender Linux y ciberseguridad.
-
 ---
-
 # 📚 Command Dictionary
 
 | Comando | Viene de | 💡 Idea para recordarlo |
@@ -29,18 +25,3 @@ Mi biblioteca personal de comandos Linux para aprender Linux y ciberseguridad.
 | `du` | **disk usage** | 💾 Ver uso de disco |
 | `file` | **file** | 📄 Identificar el tipo de archivo |
 
----
-
-# 📁 Navigation
-
-## `pwd`
-
-**Significado:** `print working directory`
-
-**¿Qué hace?**  
-Muestra la ruta del directorio en el que te encuentras actualmente.
-
-**Sintaxis:**
-
-```bash
-pwd
